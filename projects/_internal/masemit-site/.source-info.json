@@ -2,7 +2,7 @@
   "source_repo": "masem-at/masemit-site",
   "project_name": "masemit-site",
   "source_folders": "docs",
-  "synced_at": "2026-11-09T19:06:56Z",
-  "commit_sha": "dc5a2d36396b71a2c2328a38fe446568f1ba3684",
-  "commit_message": "feat: support clubs and celebrations, sharpen the briefing prompt\n"
+  "synced_at": "2026-12-11T19:29:16Z",
+  "commit_sha": "7b4adedc2568acf0300847b6dfe52af2b7c25142",
+  "commit_message": "Merge pull request #8 from masem-at/feat/presale-tests\n"
 }

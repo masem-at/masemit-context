@@ -2,7 +2,7 @@
 
 > Auto-generated table of contents for masemit-site.
 > Source: `masem-at/masemit-site`
-> Last sync: 2026-11-09 19:06:56 UTC | Commit: `dc5a2d36396b71a2c2328a38fe446568f1ba3684`
+> Last sync: 2026-12-11 19:29:16 UTC | Commit: `7b4adedc2568acf0300847b6dfe52af2b7c25142`
 
 ---
 
@@ -34,6 +34,10 @@
 ## docs/party-mode/memories/installed
 
 - [`.memlog.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/_internal/masemit-site/docs/party-mode/memories/installed/.memlog.md)
+
+## docs
+
+- [`presale-go-live.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/_internal/masemit-site/docs/presale-go-live.md)
 
 ## docs/sprint-artifacts
 
