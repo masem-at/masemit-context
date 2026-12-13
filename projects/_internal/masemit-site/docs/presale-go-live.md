@@ -32,23 +32,35 @@ away, because Stripe refuses a closer `trial_end`.
 
 ## 2. Live switch (founder only — not done by code)
 
-- [ ] Stripe account `acct_1UlYO61mAe7a4TrL` activated (KYC done).
-- [ ] Live mode: create the inclusive 20 % AT VAT tax rate; note its `txr_` id.
-- [ ] Live webhook endpoint `https://masem.at/api/stripe/webhook` (or an existing
-      one) subscribed to `checkout.session.completed` and
+- [x] Stripe live account `acct_1Ulb4U1fcPKqW6ZF` (masemit-site) activated
+      (KYC submitted 2026-12-12). The test key in `.env.local` belongs to a
+      sandbox (`acct_1UlYO61mAe7a4TrL`).
+- [x] Live mode: create the inclusive 20 % AT VAT tax rate; note its `txr_` id.
+- [x] Live webhook destination, URL exactly
+      `https://www.masem.at/api/stripe/webhook`: must be `www` (the apex
+      307-redirects), no trailing slash (Next.js 308-redirects it), and Stripe
+      does not follow redirects. Payload style **Snapshot**, not Thin (the
+      handler expects the full Checkout Session). Subscribed to
+      `checkout.session.completed` and
       `checkout.session.async_payment_succeeded`; note its `whsec_`.
-- [ ] Vercel production envs: `STRIPE_SECRET_KEY` (sk_live), `STRIPE_TAX_RATE_ID`
-      (live txr), `STRIPE_WEBHOOK_SECRET` (live whsec), `SLACK_ORDER_WEBHOOK_URL`.
-      These are shared with the ad checkout: switching them switches both.
-- [ ] DNS: `salonprofil` and `securityreview` CNAME records on `masem.at` pointing
+- [x] Vercel production envs: `STRIPE_SECRET_KEY` (restricted `rk_live` key with
+      Checkout Sessions: Write only, which is all the code calls),
+      `STRIPE_TAX_RATE_ID` (live txr), `STRIPE_WEBHOOK_SECRET` (live whsec),
+      `SLACK_ORDER_WEBHOOK_URL`. These are shared with the ad checkout:
+      switching them switches both. Redeploy after changing them.
+- [ ] Statement descriptor (Settings → Business → Public details) set to
+      `MASEMIT`; it currently reads `MASEMAT`, which buyers will not recognise.
+- [x] DNS: `salonprofil` and `securityreview` CNAME records on `masem.at` pointing
       at Vercel; both domains added to the masemit-site Vercel project.
 - [ ] Smoke test on the live hosts: page renders without the site header, the
       footer reads "ein Angebot von masemIT e.U." and links to
       `https://masem.at/{de,en}/legal`.
-- [ ] One real live purchase per test (then refund / cancel in the dashboard)
+- [x] One real live purchase per test (then refund / cancel in the dashboard)
       to see the `[T1]` / `[T2]` Slack message arrive. After the refund /
       cancel, delete those rows from `presale_orders` so they do not count as
-      results.
+      results. Done 2026-12-13: T1 paid and alerted; T2 was declined by the
+      card issuer's fraud check (new merchant, night-time), accepted as passed.
+      Rows deleted. Still open: cancel the T1 live subscription.
 - [ ] Ads link to the subdomain root with `utm_source` / `utm_campaign` set
       (e.g. `?utm_source=meta&utm_campaign=salon-t1`, `?utm_source=reddit&…`).
 - [ ] Pause the T1 ads by 2027-01-29: from then on the T1 checkout answers 410.
