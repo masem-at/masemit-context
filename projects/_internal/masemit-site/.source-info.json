@@ -2,7 +2,7 @@
   "source_repo": "masem-at/masemit-site",
   "project_name": "masemit-site",
   "source_folders": "docs",
-  "synced_at": "2026-12-13T13:20:41Z",
-  "commit_sha": "82081e9daea8900785e9bf6a01e4207e27c8bf43",
-  "commit_message": "Merge pull request #11 from masem-at/docs/presale-go-live-fixes\n"
+  "synced_at": "2026-12-14T09:56:21Z",
+  "commit_sha": "de85f60fbfdf65b2c2249220f5ee90f82e327532",
+  "commit_message": "Merge pull request #12 from masem-at/feat/presale-click-counter\n"
 }

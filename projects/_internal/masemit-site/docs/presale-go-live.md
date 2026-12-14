@@ -67,10 +67,12 @@ away, because Stripe refuses a closer `trial_end`.
 
 ## 3. Running the tests
 
-- Funnel events in the masemIT analytics (project `masem`): `presale_view`,
-  `presale_cta_click`, `presale_checkout_started`, `presale_paid`, each with
-  `test` and `utm_*`. `presale_paid` fires on the success page; the paid
-  status in `presale_orders` (set only by the webhook) is the source of truth.
+- Funnel: visits = page views by `utm_campaign` in the masemIT analytics
+  (project `masem`); buy-button clicks = `presale_clicks` (`b2b_checked` false
+  means the visitor was stopped by the B2B box); checkout started = rows in
+  `presale_orders`; paid = `presale_orders` with status `paid` (set only by the
+  webhook). The `presale_*` analytics events do not arrive: the tracker drops
+  custom events without consent. Clicks are counted from 2026-12-14 on.
 - T1 cancellation before the start: the buyer emails contact@masem.at; cancel
   the subscription in the Stripe dashboard (nothing has been charged).
 - T2 delivery: the buyer emails the questionnaire and policies to
