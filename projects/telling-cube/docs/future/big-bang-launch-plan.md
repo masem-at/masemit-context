@@ -223,9 +223,9 @@ This launch is complete when:
 
 ## References
 
-- Epic 01: `docs/epics/epic-01-curated-reports.md` (DONE)
-- Epic 02: `docs/epics/epic-02-multi-year-scenarios.md`
-- Epic 03: `docs/epics/epic-03-hr-data-domain.md`
+- Epic 01: `_bmad-output/initiative-telling-cube/archive-v6/docs/epics/epic-01-curated-reports.md` (DONE)
+- Epic 02: `_bmad-output/initiative-telling-cube/archive-v6/docs/epics/epic-02-multi-year-scenarios.md`
+- Epic 03: `_bmad-output/initiative-telling-cube/archive-v6/docs/epics/epic-03-hr-data-domain.md`
 - Product Hunt Plan: `docs/future/plan-product-hunt-launch-2026.md`
 - Curated Reports Concept: `docs/future/concept-curated-reports-free-tier.md`
 - hoki.help: https://hoki.help

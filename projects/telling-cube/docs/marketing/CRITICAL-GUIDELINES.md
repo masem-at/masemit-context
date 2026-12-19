@@ -75,24 +75,7 @@
 
 ### Pricing Structure
 
-**Model**: ONE-TIME LIFETIME PURCHASE (not subscription!)
-
-| Tier | Price | Seats | Description |
-|------|-------|-------|-------------|
-| Supporter S | €29 | 1 | Individual |
-| Supporter M | €99 | 1 | Individual |
-| Supporter L | €299 | 1 | Professional |
-| Team Plus | €599 | 5 | Small Team |
-| Department Partner | €999 | 20 | Department |
-
-**Key Points**:
-- ✅ "Lifetime access - pay once, use forever"
-- ✅ "Grandfathered pricing - no price increases"
-- ✅ "Unlimited scenario generations"
-- ❌ "€9/month" (WRONG - this doesn't exist!)
-- ❌ "monthly subscription" (WRONG - it's one-time!)
-
-**Source**: components/landing/PricingSection.tsx
+Take every tier, price and billing period from `lib/pricing/tiers.ts`. Never copy prices into this file; they go stale.
 
 ---
 
@@ -154,7 +137,7 @@
 
 #### Step 2: Verify Assumptions Against Codebase
 ```
-✅ Pricing: Read components/landing/PricingSection.tsx
+✅ Pricing: Read lib/pricing/tiers.ts
 ✅ Features: Grep codebase for actual capabilities
 ✅ Legal/Trademark: Check documented compliance rules (IBCS©)
 ✅ Privacy: Verify no personal identifiers in content
@@ -162,7 +145,7 @@
 ```
 
 **Why this matters:**
-- **Real failure case**: Sophie created LinkedIn posts with €9/month pricing (doesn't exist - actual: €29-€999 lifetime)
+- **Real failure case**: Sophie created LinkedIn posts with €9/month pricing (did not exist at the time)
 - **Real failure case**: Used "IBCS-compliant" (trademark violation - should be "inspired by IBCS©")
 - **Real failure case**: Mentioned "Product Owner" title (privacy/legal risk)
 
@@ -209,7 +192,7 @@
 - [x] Reviewed [list files read]
 
 **Step 2: Fact Verification**
-- [x] Pricing verified from: components/landing/PricingSection.tsx
+- [x] Pricing verified from: lib/pricing/tiers.ts
 - [x] Features verified by: [grep command or file reads]
 - [x] IBCS© language: "inspired by IBCS©" ✅
 - [x] Privacy check: No personal identifiers ✅
@@ -256,7 +239,7 @@
 ### Incident #1: LinkedIn Post Violations (2025-11-22)
 **Agent:** Sophie
 **Violations Found:**
-1. ❌ Used "€9/month" pricing (doesn't exist - actual: €29-€999 lifetime)
+1. ❌ Used "€9/month" pricing (did not exist at the time)
 2. ❌ Mentioned "Product Owner" title (privacy/legal risk)
 3. ❌ Mentioned "my brother" (privacy violation)
 4. ❌ Used "IBCS-compliant" (trademark violation - should be "inspired by IBCS©")

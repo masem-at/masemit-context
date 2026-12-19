@@ -16,10 +16,10 @@
 | **PRD** | `docs/prd.md` | Main product requirements |
 | **Architecture** | `docs/architecture.md` | Core system architecture |
 | **Architecture (Auth)** | `docs/architecture/auth-dashboard-architecture.md` | Big Bang auth/dashboard spec |
-| **Epic 1** | `docs/epics/epic-01-curated-reports.md` | Curated Reports (DONE) |
-| **Epic 2** | `docs/epics/epic-02-multi-year-scenarios.md` | Multi-Year Scenarios |
-| **Epic 3** | `docs/epics/epic-03-hr-data-domain.md` | HR Data Domain |
-| **Epics 4-7** | `docs/epics-big-bang.md` | Big Bang Launch epics |
+| **Epic 1** | `_bmad-output/initiative-telling-cube/archive-v6/docs/epics/epic-01-curated-reports.md` | Curated Reports (DONE) |
+| **Epic 2** | `_bmad-output/initiative-telling-cube/archive-v6/docs/epics/epic-02-multi-year-scenarios.md` | Multi-Year Scenarios |
+| **Epic 3** | `_bmad-output/initiative-telling-cube/archive-v6/docs/epics/epic-03-hr-data-domain.md` | HR Data Domain |
+| **Epics 4-7** | `_bmad-output/initiative-telling-cube/archive-v6/docs/epics-big-bang.md` | Big Bang Launch epics |
 | **UX** | `docs/ux/dashboard-ux-spec.md` | Dashboard UX spec |
 
 ### Discovery Notes

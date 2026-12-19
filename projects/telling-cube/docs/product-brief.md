@@ -285,7 +285,7 @@ Use these consistently across all communications:
 | `docs/tellingcube-strategic-briefing.md` | Strategic positioning decision |
 | `docs/tellingcube-repositioning-strategy.md` | Detailed implementation plan |
 | `docs/prd.md` | Technical requirements (to be updated) |
-| `docs/project-context.md` | Agent coding guidelines |
+| `docs/PROJECT-CONTEXT.md` | Positioning and messaging rules |
 
 ---
 

@@ -1,7 +1,7 @@
 # masemit-context - Table of Contents
 
 > Auto-generated index of all projects in this context repository.
-> Last updated: 2026-12-14 09:56:21 UTC
+> Last updated: 2026-12-19 11:04:44 UTC
 
 ## How to use
 
@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/<pa
 
 ### _internal
 
-- Files: 61
+- Files: 60
 
 ### chainsights
 
@@ -89,8 +89,8 @@ https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/<pa
 ### telling-cube
 
 - Source: `masem-at/telling-cube`
-- Last sync: 2026-02-07T15:41:16Z
-- Files: 248
+- Last sync: 2026-12-19T11:04:43Z
+- Files: 207
 - **[📋 Project TOC](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/TOC.md)**
 
 ---

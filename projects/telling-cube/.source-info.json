@@ -2,7 +2,7 @@
   "source_repo": "masem-at/telling-cube",
   "project_name": "telling-cube",
   "source_folders": "docs",
-  "synced_at": "2026-02-07T15:41:16Z",
-  "commit_sha": "b57d14ead8308d06638c8a34b17db016545202f5",
-  "commit_message": "feat: add Controlling View with Plan vs. Actual variance analysis\n"
+  "synced_at": "2026-12-19T11:04:43Z",
+  "commit_sha": "2e637d60f6a84c200cab9be79606fc8e9f03ac4a",
+  "commit_message": "Merge pull request #2 from masem-at/chore/bmad-v7-migration\n"
 }

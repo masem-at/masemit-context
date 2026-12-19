@@ -1,3 +1,5 @@
+> **ARCHIVED 2026-12-19, outdated.** Use `AGENTS.md` instead.
+
 # Agent Briefing - tellingCube Onboarding
 **Purpose:** Quick onboarding checklist for all BMad agents
 **Target:** New agents, new sessions, or agents switching roles

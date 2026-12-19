@@ -2,14 +2,13 @@
 
 > Auto-generated table of contents for telling-cube.
 > Source: `masem-at/telling-cube`
-> Last sync: 2026-02-07 15:41:16 UTC | Commit: `b57d14ead8308d06638c8a34b17db016545202f5`
+> Last sync: 2026-12-19 11:04:43 UTC | Commit: `2e637d60f6a84c200cab9be79606fc8e9f03ac4a`
 
 ---
 
 
 ## docs
 
-- [`AGENT-BRIEFING.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/AGENT-BRIEFING.md)
 - [`DOC-AUDIT-REPORT.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/DOC-AUDIT-REPORT.md)
 - [`PROJECT-CONTEXT.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/PROJECT-CONTEXT.md)
 - [`SEO-INDEXING-FIX.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/SEO-INDEXING-FIX.md)
@@ -33,7 +32,10 @@
 
 ## docs/_masemIT/requirements
 
+- [`api-tier-gating-requirements.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/_masemIT/requirements/api-tier-gating-requirements.md)
+- [`controlling-export-requirements.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/_masemIT/requirements/controlling-export-requirements.md)
 - [`controlling-view-requirements.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/_masemIT/requirements/controlling-view-requirements.md)
+- [`purchase-flow-polish-requirements.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/_masemIT/requirements/purchase-flow-polish-requirements.md)
 
 ## docs/_masemIT/tasks
 
@@ -67,6 +69,7 @@
 
 ## docs/archive
 
+- [`AGENT-BRIEFING.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/archive/AGENT-BRIEFING.md)
 - [`README.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/archive/README.md)
 
 ## docs/archive/early-planning
@@ -119,18 +122,6 @@
 
 - [`icon-system.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/design/icon-system.md)
 
-## docs
-
-- [`epics-big-bang.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/epics-big-bang.md)
-
-## docs/epics
-
-- [`epic-01-curated-reports.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/epics/epic-01-curated-reports.md)
-- [`epic-02-multi-year-scenarios.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/epics/epic-02-multi-year-scenarios.md)
-- [`epic-03-hr-data-domain.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/epics/epic-03-hr-data-domain.md)
-- [`epic-08-healthcare-sector.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/epics/epic-08-healthcare-sector.md)
-- [`sprint-status.yaml`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/epics/sprint-status.yaml)
-
 ## docs/future
 
 - [`big-bang-launch-plan.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/future/big-bang-launch-plan.md)
@@ -143,6 +134,10 @@
 ## docs
 
 - [`implementation-readiness-report-2026-01-19.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/implementation-readiness-report-2026-01-19.md)
+
+## docs/integrations
+
+- [`mms-party-consent-integration-guide.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/integrations/mms-party-consent-integration-guide.md)
 
 ## docs/launch
 
@@ -188,6 +183,10 @@
 ## docs/marketing/launch
 
 - [`youtube-metadata.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/marketing/launch/youtube-metadata.md)
+
+## docs/marketing
+
+- [`linkedin-controlling-view-posts-v2.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/marketing/linkedin-controlling-view-posts-v2.md)
 
 ## docs/marketing/research
 
@@ -257,52 +256,6 @@
 - [`linkedin-share-button.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/specs/linkedin-share-button.md)
 - [`ui-content-update-spec.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/specs/ui-content-update-spec.md)
 - [`zip-bundle-downloads.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/specs/zip-bundle-downloads.md)
-
-## docs/sprint-artifacts
-
-- [`2-1-extend-scenario-model-for-multi-year.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/2-1-extend-scenario-model-for-multi-year.md)
-- [`2-2-year-duration-selector-ui.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/2-2-year-duration-selector-ui.md)
-- [`2-3-multi-year-event-generation-logic.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/2-3-multi-year-event-generation-logic.md)
-- [`2-4-time-dimension-extensions.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/2-4-time-dimension-extensions.md)
-- [`2-5-extended-json-csv-export.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/2-5-extended-json-csv-export.md)
-- [`2-6-multi-year-chart-trend-line.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/2-6-multi-year-chart-trend-line.md)
-- [`2-7-yoy-comparison-chart.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/2-7-yoy-comparison-chart.md)
-- [`2-8-progressive-generation-ui.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/2-8-progressive-generation-ui.md)
-- [`2-9-tier-based-access-control.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/2-9-tier-based-access-control.md)
-- [`3-1-hr-event-types-employee-entity.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-1-hr-event-types-employee-entity.md)
-- [`3-10-net-based-charity-calculation.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-10-net-based-charity-calculation.md)
-- [`3-11-api-docs-hr-endpoint.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-11-api-docs-hr-endpoint.md)
-- [`3-12-api-docs-bug-fixes.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-12-api-docs-bug-fixes.md)
-- [`3-2-hr-event-generation-logic.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-2-hr-event-generation-logic.md)
-- [`3-3-hr-export-api-endpoints.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-3-hr-export-api-endpoints.md)
-- [`3-4-hr-view-page.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-4-hr-view-page.md)
-- [`3-5-headcount-by-department-chart.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-5-headcount-by-department-chart.md)
-- [`3-6-turnover-trend-chart.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-6-turnover-trend-chart.md)
-- [`3-7-compensation-distribution-chart.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-7-compensation-distribution-chart.md)
-- [`3-8-workforce-demographics-charts.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-8-workforce-demographics-charts.md)
-- [`3-9-privacy-disclaimer-synthetic-data-badge.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/3-9-privacy-disclaimer-synthetic-data-badge.md)
-- [`4-9-auth-aware-navigation.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/4-9-auth-aware-navigation.md)
-- [`8-10-validate-all-curated-examples.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/8-10-validate-all-curated-examples.md)
-- [`8-11-add-ci-reconciliation-test.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/8-11-add-ci-reconciliation-test.md)
-- [`8-5-investigate-payroll-event-generation.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/8-5-investigate-payroll-event-generation.md)
-- [`8-6-fix-payroll-reconciliation.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/8-6-fix-payroll-reconciliation.md)
-- [`8-7-fix-duplicate-month-bug.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/8-7-fix-duplicate-month-bug.md)
-- [`8-8-add-generation-time-validation.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/8-8-add-generation-time-validation.md)
-- [`8-9-regenerate-healthcare-example.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/8-9-regenerate-healthcare-example.md)
-- [`9-1-fix-paid-user-scenario-retention.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/9-1-fix-paid-user-scenario-retention.md)
-- [`9-2-fix-dashboard-dark-mode.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/9-2-fix-dashboard-dark-mode.md)
-- [`sprint-status.yaml`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/sprint-status.yaml)
-
-## docs/sprint-artifacts/stories
-
-- [`4-1-database-schema-entitlements-model.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/stories/4-1-database-schema-entitlements-model.md)
-- [`4-2-magic-link-request-api.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/stories/4-2-magic-link-request-api.md)
-- [`4-3-magic-link-verification-jwt-session.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/stories/4-3-magic-link-verification-jwt-session.md)
-- [`4-4-session-management-apis.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/stories/4-4-session-management-apis.md)
-- [`4-5-login-page-ui.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/stories/4-5-login-page-ui.md)
-- [`4-6-dashboard-layout-welcome-banner.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/stories/4-6-dashboard-layout-welcome-banner.md)
-- [`4-7-scenario-cards-view-download.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/stories/4-7-scenario-cards-view-download.md)
-- [`4-8-dashboard-data-api.md`](https://raw.githubusercontent.com/masem-at/masemit-context/refs/heads/master/projects/telling-cube/docs/sprint-artifacts/stories/4-8-dashboard-data-api.md)
 
 ## docs/standards
 

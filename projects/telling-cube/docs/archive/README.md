@@ -10,8 +10,8 @@
 All files in this archive are **OUTDATED** and kept for historical reference only.
 
 **For current project information, see:**
-- `docs/PROJECT-CONTEXT.md` - Current state
-- `docs/AGENT-BRIEFING.md` - What to read first
+- `docs/PROJECT-CONTEXT.md` - Positioning
+- `AGENTS.md` - Rules for agents
 - `docs/_masemIT/readme.md` - Company context
 - `docs/marketing/CRITICAL-GUIDELINES.md` - Mandatory rules
 
@@ -49,8 +49,8 @@ All files in this archive are **OUTDATED** and kept for historical reference onl
 **You probably shouldn't be here!**
 
 These files are outdated and will mislead you. Go read:
-1. `docs/PROJECT-CONTEXT.md` - Current state of the project
-2. `docs/AGENT-BRIEFING.md` - What you should actually read
+1. `docs/PROJECT-CONTEXT.md` - Positioning
+2. `AGENTS.md` - Rules for agents
 
 **Still need historical context?** Ask River (BMad Orchestrator) first.
 
