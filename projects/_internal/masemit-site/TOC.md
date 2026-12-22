@@ -2,7 +2,7 @@
 
 > Auto-generated table of contents for masemit-site.
 > Source: `masem-at/masemit-site`
-> Last sync: 2026-12-14 09:56:21 UTC | Commit: `de85f60fbfdf65b2c2249220f5ee90f82e327532`
+> Last sync: 2026-12-22 21:45:47 UTC | Commit: `28621c43a46d7381f61aeffc043e0683e7736d97`
 
 ---
 

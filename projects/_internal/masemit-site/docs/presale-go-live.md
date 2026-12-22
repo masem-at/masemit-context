@@ -37,8 +37,8 @@ away, because Stripe refuses a closer `trial_end`.
       sandbox (`acct_1UlYO61mAe7a4TrL`).
 - [x] Live mode: create the inclusive 20 % AT VAT tax rate; note its `txr_` id.
 - [x] Live webhook destination, URL exactly
-      `https://www.masem.at/api/stripe/webhook`: must be `www` (the apex
-      307-redirects), no trailing slash (Next.js 308-redirects it), and Stripe
+      `https://masem.at/api/stripe/webhook`: must be the apex (since
+      2026-12-22 `www` 308-redirects to `masem.at`), no trailing slash (Next.js 308-redirects it), and Stripe
       does not follow redirects. Payload style **Snapshot**, not Thin (the
       handler expects the full Checkout Session). Subscribed to
       `checkout.session.completed` and
